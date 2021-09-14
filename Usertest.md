@@ -1,1 +1,6 @@
-This is the outcome of our usertest 
+We have decided to do a before and after usertest with a player who plays video games often and one that does not. 
+
+Usertest with the sketches of the more experienced player:
+
+
+Usertest with the sketches of the lesser experienced player: 
